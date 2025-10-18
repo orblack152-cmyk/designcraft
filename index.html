@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DesignCraft - Templates Notion & Canva Premium | Burkina Faso</title>
+    <meta name="description" content="Achetez des templates Notion et Canva professionnels. Design moderne, livraison instantanée, paiement Mobile Money. Plus de 2000 clients satisfaits en Afrique.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+    <nav>
+        <h1>DesignCraft</h1>
+        <ul id="navList">
+            <li><a href="#features">Avantages</a></li>
+            <li><a href="#templates">Templates</a></li>
+            <li><a href="#testimonials">Avis</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="theme-toggle" id="themeToggle"><span id="themeIcon">☀️</span></button></li>
+        </ul>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+    </nav>
+    <div class="email-popup" id="emailPopup">
+        <button class="popup-close" id="popupClose">×</button>
+        <h3>🎁 Template Gratuit !</h3>
+        <p>Recevez notre "Daily Planner Lite" + conseils productivité</p>
+        <form class="email-form" action="https://formspree.io/f/mdkwbaql" method="POST">
+            <input type="email" name="email" placeholder="votre@email.com" required>
+            <input type="text" name="name" placeholder="Votre prénom" required>
+            <button type="submit">Recevoir le template gratuit</button>
+        </form>
+    </div>
+    <header>
+        <div class="hero-content">
+            <div class="hero-badges">
+                <span class="badge">⭐ 4.9/5 sur 247 avis</span>
+                <span class="badge">🚀 2000+ clients satisfaits</span>
+            </div>
+            <h2>Templates Premium Notion & Canva</h2>
+            <p>Gagnez 5h par semaine avec nos templates professionnels. Livraison instantanée, paiement Mobile Money.</p>
+            <div>
+                <a href="#templates" class="cta-button">Découvrir les templates →</a>
+                <button class="cta-button cta-secondary" id="getFreeTemplate">Template gratuit 🎁</button>
+            </div>
+        </div>
+    </header>
+    <section id="features">
+        <div class="section-header">
+            <h2>Pourquoi DesignCraft ?</h2>
+            <p class="section-subtitle">Des templates conçus pour maximiser votre efficacité</p>
+        </div>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <h3>Design Pro</h3>
+                <p>Interfaces modernes testées par 2000+ utilisateurs africains</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⚡</div>
+                <h3>Livraison Instantanée</h3>
+                <p>Téléchargement immédiat par email après paiement</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <h3>Prix Africains</h3>
+                <p>Tarifs adaptés. Paiement Mobile Money accepté</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🔄</div>
+                <h3>Mises à jour Gratuites</h3>
+                <p>Recevez toutes les améliorations futures sans frais</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📱</div>
+                <h3>Multi-appareils</h3>
+                <p>Compatible desktop, tablette et mobile</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🛡️</div>
+                <h3>Garantie 30 jours</h3>
+                <p>Remboursement complet si non satisfait</p>
+            </div>
+        </div>
+    </section>
+    <section id="templates">
+        <div class="section-header">
+            <h2>Nos Templates Premium</h2>
+            <p class="section-subtitle">Chaque template inclut : Guide PDF + Vidéo tuto + Support email</p>
+        </div>
+        <div class="filters">
+            <button class="active" data-filter="all">Tous</button>
+            <button data-filter="notion">Notion</button>
+            <button data-filter="canva">Canva</button>
+        </div>
+        <div class="grid">
+            <div class="card" data-type="notion">
+                <div class="card-image-wrapper">
+                    <span class="card-badge">🔥 Populaire</span>
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800" alt="Planificateur" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h3>Planificateur Quotidien Pro</h3>
+                    <p>Dashboard complet : tâches, objectifs, routines, suivi d'habitudes.</p>
+                    <div class="card-stats">
+                        <span>⭐ 4.9 (127 avis)</span>
+                        <span>📥 847 téléchargements</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">2500 FCFA</span>
+                        <button class="buy-btn">Acheter →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card" data-type="canva">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800" alt="Portfolio" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h3>Portfolio Créatif Premium</h3>
+                    <p>20 pages professionnelles pour designers et photographes.</p>
+                    <div class="card-stats">
+                        <span>⭐ 5.0 (89 avis)</span>
+                        <span>📥 623 téléchargements</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">4000 FCFA</span>
+                        <button class="buy-btn">Acheter →</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card" data-type="notion">
+                <div class="card-image-wrapper">
+                    <span class="card-badge">⭐ Best-seller</span>
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Business" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h3>Business Dashboard Complet</h3>
+                    <p>CRM, gestion projets, finances, KPIs, factures.</p>
+                    <div class="card-stats">
+                        <span>⭐ 4.8 (203 avis)</span>
+                        <span>📥 1.2k téléchargements</span>
+                    </div>
+                    <div class="card-footer">
+                        <span class="price">6000 FCFA</span>
+                        <button class="buy-btn">Acheter →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="testimonials">
+        <div class="section-header">
+            <h2>Avis de nos clients</h2>
+            <p class="section-subtitle">Plus de 2000 utilisateurs satisfaits en Afrique</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Le Business Dashboard a transformé ma gestion. Je gagne 5h par semaine et mes revenus ont augmenté de 30% !"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">M</div>
+                    <div>
+                        <h4>Marie Diallo</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Freelance Designer • Dakar</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Templates magnifiques et faciles à personnaliser. Le paiement Wave a été instantané. Bravo !"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div>
+                        <h4>Amadou Traoré</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Étudiant Marketing • Bamako</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Qualité pro à prix abordable. Le support répond en moins de 24h. Meilleur achat de l'année !"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">F</div>
+                    <div>
+                        <h4>Fatou Sow</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Entrepreneuse • Ouagadougou</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="faq">
+        <div class="section-header">
+            <h2>Questions Fréquentes</h2>
+            <p class="section-subtitle">Tout ce que vous devez savoir</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    Comment recevoir mon template après achat ?
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    Vous recevez un email instantané avec le lien de téléchargement après paiement. Le lien est valable 30 jours.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Quels moyens de paiement acceptez-vous ?
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    Nous acceptons : Wave, Orange Money, MTN Mobile Money, cartes bancaires (Visa/Mastercard) et PayPal.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Puis-je utiliser les templates commercialement ?
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    Oui ! Licence commerciale incluse. Vous pouvez utiliser les templates pour vos projets clients.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    Y a-t-il du support inclus ?
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    Oui ! Support par email sous 24h maximum. Guide PDF et vidéo tutoriel inclus.
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="section-header">
+            <h2>À propos de DesignCraft</h2>
+        </div>
+        <p>Je suis <span class="highlight">Saturnin Kagambega</span>, designer et développeur basé à Ouagadougou. Passionné par la productivité et le design, j'ai créé DesignCraft pour aider les créateurs, étudiants et entrepreneurs africains à gagner du
+            temps avec des outils modernes et accessibles.</p>
+        <p>Chaque template est conçu avec soin, testé par de vrais utilisateurs, et adapté aux besoins spécifiques du marché africain.</p>
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="#contact" class="cta-button">Contactez-moi</a>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="section-header">
+            <h2>Contactez-nous</h2>
+            <p class="section-subtitle">Une question ? Un problème ? Nous répondons sous 24h</p>
+        </div>
+        <div class="success-message" id="contactSuccess">
+            ✅ Merci ! Votre message a été envoyé. Nous vous répondrons sous 24h.
+        </div>
+        <form id="contactForm" action="https://formspree.io/f/xgvndyrv" method="POST">
+            <div class="form-group">
+                <label for="name">Votre nom *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Votre email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Sujet</label>
+                <select id="subject" name="subject">
+                <option value="support">Support technique</option>
+                <option value="achat">Question achat</option>
+                <option value="partenariat">Partenariat</option>
+                <option value="autre">Autre</option>
+            </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Votre message *</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit">Envoyer le message</button>
+        </form>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>DesignCraft</h3>
+                <p>Templates premium pour booster votre productivité. Conçus pour l'Afrique.</p>
+                <p style="margin-top: 16px;">📧 contact@designcraft.bf<br>📱 +226 70 12 34 56</p>
+            </div>
+            <div class="footer-section">
+                <h3>Produits</h3>
+                <ul>
+                    <li><a href="#templates">Templates Notion</a></li>
+                    <li><a href="#templates">Templates Canva</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Informations</h3>
+                <ul>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">CGV</a></li>
+                    <li><a href="#">Confidentialité</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 DesignCraft — Créé avec ♥ à Ouagadougou par Saturnin Kagambega</p>
+        </div>
+    </footer>
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">×</button>
+            <h2 id="modalTitle">Template Title</h2>
+            <p id="modalDescription" style="color: var(--text-muted); margin-bottom: 30px;">Description complète du template</p>
+            <div class="modal-gallery">
+                <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400" alt="Aperçu 1">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400" alt="Aperçu 2">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400" alt="Aperçu 3">
+            </div>
+            <div class="modal-includes">
+                <h3>📦 Ce qui est inclus :</h3>
+                <ul>
+                    <li>Template Notion/Canva complet</li>
+                    <li>Guide d'installation PDF</li>
+                    <li>Tutoriel vidéo HD</li>
+                    <li>Support email sous 24h</li>
+                    <li>Mises à jour gratuites</li>
+                    <li>Licence commerciale</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-elevated); padding: 24px; border-radius: 16px; margin-top: 24px;">
+                <h3>💳 Payer avec PayDunya :</h3>
+                <div class="payment-buttons">
+                    <a href="#" class="payment-btn" id="paymentPaydunya">📱 Payer avec PayDunya (Mobile Money, Carte...)</a>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <p style="font-size: 2rem; font-weight: 700; margin-bottom: 20px;" id="modalPrice">Prix</p>
+                <p style="color: var(--text-muted);">🛡️ Garantie 30 jours satisfait ou remboursé</p>
+            </div>
+        </div>
+    </div>
+    <script src="/java.js"></script>
+</body>
+
+</html>
